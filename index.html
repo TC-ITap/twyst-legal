@@ -4,36 +4,677 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+
   <title>TWYST | Legal Information</title>
+
   <style>
-    body {
+    * {
       margin: 0;
-      background: #111;
-      color: #eee;
-      font-family: Arial, sans-serif;
+      padding: 0;
+      box-sizing: border-box;
     }
-    main {
-      max-width: 850px;
-      margin: 50px auto;
-      padding: 25px;
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #101010;
+      color: #eeeeee;
       line-height: 1.8;
     }
-    h1, h2 { color: #ff6b35; }
-    a { color: #ff8a50; }
-    .links { display: flex; gap: 20px; flex-wrap: wrap; }
+
+    a {
+      color: #ff7628;
+      text-decoration: none;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(16, 16, 16, 0.96);
+      border-bottom: 1px solid #292929;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      color: #ff7628;
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: #dddddd;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover {
+      color: #ff7628;
+    }
+
+    .hero {
+      padding: 65px 20px 55px;
+      text-align: center;
+      background: linear-gradient(135deg, #191919, #24140d);
+      border-bottom: 1px solid #302018;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 span {
+      color: #ff7628;
+    }
+
+    .hero p {
+      color: #aaaaaa;
+      font-size: 15px;
+    }
+
+    .container {
+      max-width: 1050px;
+      margin: 45px auto;
+      padding: 0 22px;
+    }
+
+    .legal-card {
+      background: #181818;
+      border: 1px solid #292929;
+      border-radius: 12px;
+      padding: 35px;
+      margin-bottom: 30px;
+    }
+
+    .legal-card h2 {
+      color: #ff7628;
+      font-size: 25px;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #333333;
+    }
+
+    .legal-card h3 {
+      color: #ffffff;
+      font-size: 17px;
+      margin: 25px 0 10px;
+    }
+
+    .legal-card p {
+      color: #c5c5c5;
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+
+    .legal-card ul {
+      color: #c5c5c5;
+      margin: 10px 0 18px 25px;
+      font-size: 14px;
+    }
+
+    .legal-card li {
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      color: #888888;
+      font-size: 12px;
+      margin-bottom: 20px;
+    }
+
+    .notice {
+      padding: 15px;
+      background: #24180f;
+      border-left: 3px solid #ff7628;
+      color: #d8c2b3;
+      font-size: 13px;
+      margin: 20px 0;
+    }
+
+    footer {
+      border-top: 1px solid #292929;
+      text-align: center;
+      padding: 30px 15px;
+      color: #888888;
+      font-size: 13px;
+    }
+
+    footer strong {
+      color: #ff7628;
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        padding: 15px 5%;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .hero {
+        padding: 45px 15px;
+      }
+
+      .hero h1 {
+        font-size: 30px;
+      }
+
+      .container {
+        margin: 25px auto;
+        padding: 0 12px;
+      }
+
+      .legal-card {
+        padding: 22px 17px;
+      }
+
+      .legal-card h2 {
+        font-size: 21px;
+      }
+    }
   </style>
 </head>
-<body>
-  <main>
-    <h1>TWYST</h1>
-    <h2>Legal Information</h2>
-    <p>Welcome to the official legal information page
-       for the TWYST OTT application.</p>
 
-    <div class="links">
-      <a href="./privacy-policy/">Privacy Policy</a>
-      <a href="./terms-and-conditions/">Terms & Conditions</a>
-    </div>
+<body>
+
+  <header class="navbar">
+    <a href="#" class="logo">TWYST</a>
+
+    <nav class="nav-links">
+      <a href="#about">About Us</a>
+      <a href="#terms">Terms & Conditions</a>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#refund">Refund Policy</a>
+      <a href="#grievance">Grievance</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Legal <span>Information</span></h1>
+    <p>Transparency, trust and a better entertainment experience.</p>
+  </section>
+
+  <main class="container">
+
+    <section class="legal-card" id="about">
+      <h2>About TWYST</h2>
+      <p>
+        Welcome to TWYST, your destination for entertainment content
+        across languages and genres. We aim to provide an engaging
+        entertainment experience through movies, shows and other
+        digital content.
+      </p>
+      <p>
+        If you have any questions or comments, please contact us
+        through the support details provided in the TWYST application.
+      </p>
+    </section>
+
+    <section class="legal-card" id="terms">
+      <h2>Terms & Conditions</h2>
+      <p class="updated">Please read these terms carefully before using TWYST.</p>
+
+      The terms “We” / “Us” / “Our”/”Company” individually and collectively refer to The ${ApplicationConstants.APP_NAME} Application 
+          and the terms “Visitor” ”User” refer to the users.<br><br>
+          
+          This page states the Terms and Conditions under which you (Visitor) may visit the ${ApplicationConstants.APP_NAME}
+          Application (“App”). Please read this page carefully. If you do not accept the Terms and
+          Conditions stated here, we would request you to exit this App. The business, any of its
+          business divisions and / or its subsidiaries, associate companies or subsidiaries to
+          subsidiaries or such other investment companies (in India or abroad) reserve their respective
+          rights to revise these Terms and Conditions at any time by updating this posting. You should
+          visit this page periodically to re-appraise yourself of the Terms and Conditions, because they
+          are binding on all users of this Website.<br><br>
+          
+          <strong>USE OF CONTENT</strong><br><br>
+          All logos, brands, marks headings, labels, names, signatures, numerals, shapes or any
+          combinations thereof, appearing in this site, except as otherwise noted, are properties
+          either owned, or used under licence, by the business and/or its associate entities who
+          feature on this Website. The use of these properties or any other content on this site, except
+          as provided in these terms and conditions or in the site content, is strictly prohibited.
+          
+          <br><br>You may not sell or modify the content of this Website or reproduce, display, publicly
+          perform, distribute, or otherwise use the materials in any way for any public or commercial
+          purpose without the respective organisation’s or entity’s written permission.<br><br>
+
+          <strong>ACCEPTABLE APPLICATION USE</strong><br><br>
+
+          (A) Security Rules:<br><br>
+          Visitors are prohibited from violating or attempting to violate the security of the ${ApplicationConstants.APP_NAME}
+          Application, including, without limitation, (1) accessing data not intended for such user or
+          logging into a server or account which the user is not authorised to access, (2) attempting to
+          probe, scan or test the vulnerability of a system or network or to breach security or
+
+          authentication measures without proper authorisation, (3) attempting to interfere with
+          service to any user, host or network, including, without limitation, via means of submitting a
+          virus or “Trojan horse” to the Website, overloading, “flooding”, “mail bombing” or
+          “crashing”, or (4) sending unsolicited electronic mail, including promotions and/or
+          advertising of products or services. Violations of system or network security may result in
+          civil or criminal liability. The business and / or its associate entities will have the right to
+          investigate occurrences that they suspect as involving such violations and will have the right
+          to involve, and cooperate with, law enforcement authorities in prosecuting users who are
+          involved in such violations.<br><br>
+          
+          (B) General Rules:<br>
+          Visitors may not use the ${ApplicationConstants.APP_NAME} Application in order to transmit, distribute, store or destroy
+          material (a) that could constitute or encourage conduct that would be considered a criminal
+          offence or violate any applicable law or regulation, (b) in a manner that will infringe the
+          copyright, trademark, trade secret or other intellectual property rights of others or violate
+          the privacy or publicity of other personal rights of others, or (c) that is libellous, defamatory,
+          pornographic, profane, obscene, threatening, abusive or hateful.You must be 18 years of
+          age, or the age of majority in your province, territory or country, to use our service. Minors
+          may only use the service under the supervision of an adult.<br><br>
+                    
+          <strong>INDEMNITY</strong><br><br>
+          The User unilaterally agrees to indemnify and hold harmless, without objection, the Company, its officers, directors, employees and agents 
+          from and against any claims, actions, demands, liabilities, losses, and damages arising from or resulting from their use of ${ApplicationConstants.APP_NAME} Application 
+          or their breach of the terms.<br><br>
+          
+          <strong>LIABILITY</strong><br><br>
+          User agrees that neither Company nor its group companies, directors, officers or employee
+          shall be liable for any direct or/and indirect or/and incidental or/and special or/and
+          consequential or/and exemplary damages, resulting from the use or/and the inability to use
+          the service or/and for cost of procurement of substitute goods or/and services or resulting
+          from any goods or/and data or/and information or/and services purchased or/and obtained
+          or/and messages received or/and transactions entered into through or/and from the service
+          or/and resulting from unauthorized access to or/and alteration of user’s transmissions
+          or/and data or/and arising from any other matter relating to the service, including but not
+          limited to, damages for loss of profits or/and use or/and data or other intangible, even if
+          Company has been advised of the possibility of such damages.
+          <br><br> User further agrees that Company shall not be liable for any damages arising from
+          interruption, suspension or termination of service, including but not limited to direct or/and
+          indirect or/and incidental or/and special consequential or/and exemplary damages, whether
+          such interruption or/and suspension or/and termination was justified or not, negligent or
+          intentional, inadvertent or advertent.<br><br>
+          User agrees that Company shall not be responsible or liable to user, or anyone, for the
+          statements or conduct of any third party of the service. In sum, in no event shall Company’s
+          total liability to the User for all damages or/and losses or/and causes of action exceed the
+          amount paid by the User to Company, if any, that is related to the cause of action.<br><br>
+
+          <strong>DISCLAIMER OF CONSEQUENTIAL DAMAGES</strong><br><br>
+          In no event shall Company or any parties, organizations or entities associated with the
+          corporate brand name us or otherwise, mentioned at this Website be liable for any damages
+          whatsoever (including, without limitations, incidental and consequential damages, lost
+          profits, or damage to computer hardware or loss of data information or business
+          interruption) resulting from the use or inability to use the Website and the Website material,
+          whether based on warranty, contract, tort, or any other legal theory, and whether or not,
+          such organization or entities were advised of the possibility of such damages.<br><br>
+
+          <strong>OFFLINE DOWNLOAD SUBSCRIPTION</strong><br><br>
+          Your ${ApplicationConstants.APP_NAME} Offline-Download membership will continue until terminated. To use the service
+          you must have Internet access for Download and a ${ApplicationConstants.APP_NAME} ready device, and provide us with
+          one or more Payment Methods. “Payment Method” means a current, valid, accepted
+          method of payment, as may be updated from time to time, and which may include payment
+          through your account with a third party. Unless you cancel your membership before your
+          billing date, you authorize us to charge the membership fee for the next billing cycle to your
+          Payment Method (see &quot;Cancellation&quot; below).<br><br>
+          
+          <strong>BILLING AND CANCELLATION (OFFLINE DOWNLOAD SUBSCRIPTIONS)</strong><br><br>
+          <strong>(A) BILLING CYCLE</strong><br><br>
+          The membership fee for the ${ApplicationConstants.APP_NAME} - Offline Download service and any other charges you may
+          incur in connection with your use of the service, such as taxes and possible transaction fees,
+          will be charged to your Payment Method on the specific billing date as per the plan chosen
+          by you. The length of your billing cycle will depend on the type of subscription that you
+          choose when you purchase the service. In some cases your payment date may change, for
+          example if your Payment Method has not successfully settled or if your paid membership
+          began on a day not contained in a given month. Visit “Manage Subscriptions” in More tab
+          from the app to Manage and Cancel your active subscriptions.<br><br>
+            
+          <strong>(B) PAYMENT METHODS</strong><br><br>
+          To use the ${ApplicationConstants.APP_NAME} - Offline Download service you must provide one or more Payment
+          Methods. You authorize us to charge any Payment Method associated to your account in
+          case your primary Payment Method is declined or no longer available to us for payment of
+          your subscription fee. You remain responsible for any uncollected amounts. If a payment is
+          not successfully settled, due to expiration, insufficient funds, or otherwise, and you do not
+          cancel your subscription, we may suspend your access to the service until we have
+          successfully charged a valid Payment Method. For some Payment Methods, the issuer may
+          charge you certain fees, such as foreign transaction fees or other fees relating to the
+          processing of your Payment Method. Local tax charges may vary depending on the Payment
+          Method used. Check with your Payment Method service provider for details.<br><br>
+
+
+          <strong>(C) UPDATING YOUR PAYMENT METHODS </strong><br><br>
+          ${ApplicationConstants.APP_NAME} uses PayU for Subscriptions against Offline Download service and does not hold the
+          details related to your cards. You can manage your payment methods by logging in to your
+          PayU account or by visiting the links provided in the emails sent to you by PayU
+          during successful transactions.<br><br>
+
+          <strong>(D) CHANGES TO THE PRICE AND SUBSCRIPTION PLANS</strong><br><br>
+          We may change our subscription plans and the price of our service from time to time.<br><br>
+          
+          <strong>Usage of ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}</strong><br><br>
+          ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} shall be entitled to modify these Terms and Conditions, rules,
+          regulations and terms of use referred to herein or provided by ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} in relation to any ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} Services, at any time, by posting the
+          same on ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}. Use of ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} constitutes
+          the User&#39;s acceptance of such Terms and Conditions, rules, regulations and terms of use
+          referred to herein or provided by ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} in relation to any ${ApplicationConstants.APP_NAME}
+          ${ApplicationConstants.APP_MOTO} Services, as may be amended from time to time..<br><br>
+
+                   
+          <strong>${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} may, at its sole and absolute discretion:</strong><br><br>
+          Restrict, suspend, or terminate any User&#39;s access to all or any part of ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} or ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} Platform Services;<br>
+          Change, suspend, or discontinue all or any part of the ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}
+          Platform Services;<br><br>
+          Reject, move, or remove any material that may be submitted by a User;<br><br>
+          Move or remove any content that is available on ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} Platform;<br><br>
+          Deactivate or delete a User&#39;s account and all related information and files on the account;<br><br>
+          Establish general practices and limits concerning use of ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}
+          Platform;<br><br>
+          Users consent to receiving communications such as announcements, administrative
+          messages and advertisements from ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} or any of its partners,
+          licensors or associates.<br><br>
+
+
+
+          <strong>Intellectual Property</strong><br><br>
+          ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} includes a combination of content created by ${ApplicationConstants.APP_NAME}
+          ${ApplicationConstants.APP_MOTO} and its partners. The intellectual property rights (&quot;Intellectual
+          Property Rights&quot;) in all software underlying ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} and the ${ApplicationConstants.APP_NAME}
+          ${ApplicationConstants.APP_MOTO} Platform and material published on ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO},
+          including (but not limited to) games, Contests, software, advertisements, written content,
+          photographs, graphics, images, illustrations, marks, logos, audio or video clippings and Flash
+          animation, is owned by ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} and its partners. Users may not
+          modify, publish, transmit, participate in the transfer or sale of, reproduce, create derivative
+          works of, distribute, publicly perform, publicly display, or in any way exploit any of the
+          materials or content on ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} either in whole or in part without
+          express written license from ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}<br><br>
+          Users are solely responsible for all materials (whether publicly posted or privately
+          transmitted) that they upload, post, e-mail, transmit, or otherwise make available on ${ApplicationConstants.APP_NAME}
+          ${ApplicationConstants.APP_MOTO} (&quot;Users&#39; Content&quot;).<br><br>
+          All names, logos, marks, labels, trademarks, copyrights or intellectual and proprietary rights
+          on ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}(s) belonging to any person (including User), entity or third
+          party are recognized as proprietary to the respective owners and any claims, controversy or
+          issues against these names, logos, marks, labels, trademarks, copyrights or intellectual and
+          proprietary rights must be directly addressed to the respective parties under notice to ${ApplicationConstants.APP_NAME}
+          ${ApplicationConstants.APP_MOTO}.<br><br>
+
+
+
+          <strong>Third Party Sites, Services and Products</strong><br><br>
+          ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} may contain links to other Internet sites owned and operated
+          by third parties. Users&#39; use of each of those sites is subject to the conditions, if any, posted
+          by the sites. ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} does not exercise control over any Internet sites
+          apart from ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} and cannot be held responsible for any content
+          residing in any third-party Internet site.<br><br>
+          Users&#39; correspondence, transactions/offers or related activities with third parties, including
+          payment providers and verification service providers, are solely between the User and that
+          third party.<br><br>
+
+        <strong>TMDb Content Attribution And Disclaimer</strong><br><br>
+
+        This product uses the TMDb API but is not endorsed or certified by TMDb.<br><br>
+
+        ${ApplicationConstants.APP_NAME} may display movie, TV show, celebrity, trailer, poster, backdrop, ratings, reviews, metadata, and other entertainment-related information provided by The Movie Database (“TMDb”) and other third-party content providers.<br><br>
+
+        All trademarks, logos, service marks, trade names, images, artwork, media assets, and intellectual property associated with TMDb or other third-party licensors remain the exclusive property of their respective owners.<br><br>
+
+        ${ApplicationConstants.APP_NAME} does not claim ownership over any third-party content obtained through TMDb APIs or associated services, including but not limited to posters, trailers, artwork, descriptions, ratings, and entertainment metadata.<br><br>
+
+        The information and content provided through TMDb APIs are intended solely for personal, non-commercial, informational, and entertainment discovery purposes within the Platform.<br><br>
+
+        While We make commercially reasonable efforts to keep the information accurate and updated, We do not guarantee the accuracy, completeness, reliability, availability, or correctness of any third-party content, including data obtained from TMDb.<br><br>
+
+        Users acknowledge and agree that TMDb is an independent third-party provider and is not affiliated with, sponsoring, operating, approving, or endorsing ${ApplicationConstants.APP_NAME}.<br><br>
+
+        Users further agree not to copy, redistribute, reproduce, scrape, commercially exploit, or publicly republish TMDb-provided content outside the Platform without obtaining appropriate rights or permissions from the respective copyright owners.<br><br>
+
+        For more information regarding TMDb terms and policies, please visit:<br>
+        https://www.themoviedb.org/documentation/api/terms-of-use<br>
+        https://www.themoviedb.org/privacy-policy<br><br>
+
+
+
+          <strong>Eligibility</strong><br><br>
+          The Contest(s) are open only to persons above the age of 18 years.<br><br>
+          The Contest(s) are open only to persons, currently residing in India.<br><br>
+          ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} may, in accordance with the laws prevailing in certain Indian
+          states, bar individuals residing in those states from participating in the Contest(s). Currently,
+          individuals residing in the Indian states of Assam, Odisha, Sikkim, Nagaland, Andhra Pradesh
+          or Telangana may not participate in the paid version of the Contest as the laws of these
+          states are unclear/ bar persons from participating in games of skill where participants are
+          required to pay to enter.<br><br>
+
+          Persons who wish to participate must have a valid email address.<br><br>
+
+          ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} may on receipt of information bar a person from participation
+          and/or withdrawing winning amounts if such person is found to be one with insider
+          knowledge of participating teams in any given contests/match, organizing boards, leagues
+          etc. Any winnings/wallet balances of such a person shall be forfeited.<br><br>
+
+          Only those Participants who have successfully registered on the ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} as well as registered prior to each match in accordance with the procedure outlined
+          above shall be eligible to participate in the matches and win prizes.<br><br>
+
+          <strong>Payment Terms</strong><br><br>
+          In respect of any transactions entered into on the ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} platform
+          Users agree to be bound by the following payment terms:<br><br>
+
+          The payment of pre-designated amount Users make to Subscribe is inclusive of the pre-
+          designated platform fee for access to the ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} Services charged by
+          ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}<br><br>
+
+          Subject to these Terms and Conditions, all amounts collected from the User are held in a
+          separate non-interest earning bank Accounts.<br><br>
+
+          1. User&#39;s winnings in any Matches will reflect as diamonds in the User&#39;s Wallet Balance. 1
+          diamond = Re.1/-.<br><br>
+
+          Withdrawal of any amount standing to the User&#39;s credit in the Wallet Balance account may
+          be made by way of a request to ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} in 7 days from the date on
+          which request has been made. ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} shall effect an online transfer
+          to the User&#39;s bank account on record with ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} within a
+          commercially reasonable period of time.<br><br>
+
+          Users agree that once they confirm a transaction on ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}, they
+          shall be bound by and make payment for that transaction.<br><br>
+
+
+
+          <strong>Verification process</strong><br><br>
+          Only those Winners who successfully complete the verification process and provide the
+          required documents within the time limit specified by ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} shall be
+          permitted to withdraw/receive their accumulated winnings/balance (or any part thereof).
+          ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} shall not entertain any claims or requests for extension of
+          time for submission of documents.<br><br>
+
+          ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} shall scrutinize all documents submitted and its decision is
+          sole and absolute.<br><br>
+
+          <strong>TAXES PAYABLE</strong><br><br>
+          All prizes shall be subject to deduction of tax (“TDS”) as per the Income Tax Act 1961. The
+          TDS rate prescribed by the Government of India with respect to any prize money amount
+          that is in excess of Rs. 10,000/- is 30% . TDS of 30% shall be deducted on Net Winnings (prize
+          money amount - contest entry amount - cash bonus). In case of any revisions by the
+          Government of India to the aforementioned rate in the future, TDS will be deducted by ${ApplicationConstants.APP_NAME}
+          ${ApplicationConstants.APP_MOTO} in accordance with the then current prescribed TDS rate. Winners
+          will be provided TDS certificates in respect of such tax deductions. The Winners shall be
+          responsible for payment of any other applicable taxes, including but not limited to, income
+          tax, gift tax, etc. in respect of the prize money.<br><br>
+                    
+          <strong>LEGALITY OF GAME OF SKILL</strong><br><br>
+          Games of skill are legal, as they are excluded from the ambit of Indian gambling legislations
+          including, the Public Gambling Act of 1867.The Indian Supreme Court in the cases of State of
+          Andhra Pradesh v. K Satyanarayana (AIR 1968 SC 825) and KR Lakshmanan v. State of Tamil
+          Nadu (AIR 1996 SC 1153) has held that a game in which success depends predominantly
+          upon the superior knowledge, training, attention, experience and adroitness of the player
+          shall be classified as a game of skill.<br><br>
+          
+          <strong>PUBLICITY</strong><br><br>
+          Acceptance of a prize by the Winner constitutes permission for ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}, and its affiliates to use the Winner&#39;s name, likeness, voice and comments for
+          advertising and promotional purposes in any media worldwide for purposes of advertising
+          and trade without any further permissions or consents and / or additional compensation
+          whatsoever.<br><br>
+          
+          <strong>DISPUTE RESOLUTION</strong><br><br>
+          The courts of competent jurisdiction at Delhi shall have exclusive jurisdiction to determine
+          any and all disputes arising out of, or in connection with, the ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}
+          Services provided by ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} (including the Contest(s)), the
+          construction, validity, interpretation and enforceability of these Terms and Conditions, or
+          the rights and obligations of the User(s) (including Participants) or ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}, as well as the exclusive jurisdiction to grant interim or preliminary relief in case of
+          any dispute referred to arbitration as given below. All such issues and questions shall be
+          governed and construed in accordance with the laws of the Republic of India.<br><br>
+
+          In the event of any legal dispute (which may be a legal issue or question) which may arise,
+          the party raising the dispute shall provide a written notification (&quot;Notification&quot;) to the other
+          party. On receipt of Notification, the parties shall first try to resolve the dispute through
+          discussions. In the event that the parties are unable to resolve the dispute within fifteen (15)
+          days of receipt of Notification, the dispute shall be settled by arbitration. <br><br>         
+          
+          The place of arbitration shall be Delhi, India. All arbitration proceedings shall be conducted
+          in English and in accordance with the provisions of the Arbitration and Conciliation Act,
+          1996, as amended from time to time.<br><br>
+
+          <strong>RELEASE AND LIMITATIONS OF LIABILITY</strong><br><br>
+          Users shall access the ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} Services provided on ${ApplicationConstants.APP_NAME}
+          ${ApplicationConstants.APP_MOTO} voluntarily and at their own risk. ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}
+          shall, under no circumstances be held responsible or liable on account of any loss or damage
+          sustained (including but not limited to any accident, injury, death, loss of property) by Users
+          or any other person or entity during the course of access to the ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} Services (including participation in the Contest(s)) or as a result of acceptance of any
+          prize.<br><br>
+
+          By entering the contests and accessing the ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} Services provided
+          therein, Users hereby release from and agree to indemnify ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO},
+          and/ or any of its directors, employees, partners, associates and licensors, from and against
+          all liability, cost, loss or expense arising out their access to the ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}
+          Services including (but not limited to) personal injury and damage to property and whether
+          direct, indirect, consequential, foreseeable, due to some negligent act or omission on their
+          part, or otherwise.<br><br>
+
+          ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} accepts no liability, whether jointly or severally, for any errors
+          or omissions, whether on behalf of itself or third parties in relation to the prizes.<br><br>
+
+          Users shall be solely responsible for any consequences which may arise due to their access
+          of ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} Services by conducting an illegal act or due to non-
+          conformity with these Terms and Conditions and other rules and regulations in relation to
+          ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} Services, including provision of incorrect address or other
+          personal details. Users also undertake to indemnify ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} and their
+          respective officers, directors, employees and agents on the happening of such an event
+          (including without limitation cost of attorney, legal charges etc.) on full indemnity basis for
+          any loss/damage suffered by ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} on account of such act on the
+          part of the Users.<br><br>
+
+          <strong>2. PRIVACY POLICY</strong><br><br>
+          All information collected from Users, such as registration and credit card information, is
+          subject to ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}’ Privacy Policy<br><br>
+
+          <strong>User Conduct</strong><br><br>
+          Users agree to abide by these Terms and Conditions and all other rules, regulations and
+          terms of use of the Website. In the event User does not abide by these Terms and
+          Conditions and all other rules, regulations and terms of use, ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}
+          may, at its sole and absolute discretion, take necessary remedial action, including but not
+          limited to:restricting, suspending, or terminating any User&#39;s access to all or any part of ${ApplicationConstants.APP_NAME}
+          ${ApplicationConstants.APP_MOTO} Services;<br><br>
+
+          Deactivating or deleting a User&#39;s account and all related information and files on the
+          account. Any amount remaining unused in the User&#39;s Game account or Winnings Account on
+          the date of deactivation or deletion shall be transferred to the User&#39;s bank account on
+          record with ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} subject to a processing fee (if any) applicable on
+          such transfers as set out herein; or<br><br>
+
+          Users agree not to use cheats, exploits, automation, software, bots, hacks or any
+          unauthorised third party software designed to modify or interfere with ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} Services and/or ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} experience or assist in such
+          activity.<br><br>
+
+          Users agree not to copy, modify, rent, lease, loan, sell, assign, distribute, reverse engineer,
+          grant a security interest in, or otherwise transfer any right to the technology or software
+          underlying ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} or ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}’ Services.
+          Users agree that without ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}’ express written consent, they shall
+          not modify or cause to be modified any files or software that are part of ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} Services.<br><br>
+
+          Users agree not to disrupt, overburden, or aid or assist in the disruption or overburdening of
+          (a) any computer or server used to offer or support ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} or the
+          ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO}’ Services (each a &quot;Server&quot;); or (2) the enjoyment of ${ApplicationConstants.APP_NAME}
+          ${ApplicationConstants.APP_MOTO} Services by any other User or person.<br><br>
+
+          Users agree not to institute, assist or become involved in any type of attack, including
+          without limitation to distribution of a virus, denial of service, or other attempts to disrupt
+          ${ApplicationConstants.APP_NAME} ${ApplicationConstants.APP_MOTO} Services or any other person&#39;s use or enjoyment of ${ApplicationConstants.APP_NAME}
+          ${ApplicationConstants.APP_MOTO} Services.<br><br>
+
+          <strong>3. REFUND POLICY</strong><br><br>
+          You can cancel your Offline Download service subscription at any time, and you will continue to
+          have access to the Offline Download service through the end of your billing period. To the extent
+          permitted by the applicable law, payments are non-refundable and we do not provide refunds or
+          credits for any partial membership periods or unwatched content. To cancel, visit “Manage
+          Subscriptions” in More tab from the app and follow the instructions for cancellation. If you cancel
+          your membership, your account will automatically close at the end of your current billing period. If
+          you signed up for Offline Download service subscription using your account with a third party as a
+          Payment Method and wish to cancel your subscription, you may need to do so through such third
+          party, for example by visiting your account with the applicable third party and turning off auto-
+          renew, or unsubscribing from the Offline Download Service subscription through that third party.<br><br>
+                    
+          <strong>4. GRIEVANCE REDRESSAL</strong><br><br>
+          If you have any grievance with respect to any of the Content, Title, Age rating, Synopsis,
+          Parental control feature etc. available on our ${ApplicationConstants.APP_NAME} App, you can register a complaint on
+          Grievance Redressal email mentioned on Contact us page.<br>
+      </div>
+
+    </section>
+
+    <section class="legal-card" id="privacy">
+      <h2>Privacy Policy</h2>
+
+      <div class="notice">
+        The privacy policy text must be completed and reviewed before
+        publishing this page. The previously supplied document does
+        not contain a complete Privacy Policy.
+      </div>
+
+      <p>
+        Add your actual privacy policy here, including the information
+        TWYST collects, how it is used, how it is shared, data retention,
+        security practices, user rights and contact details.
+      </p>
+    </section>
+
+    <section class="legal-card" id="refund">
+      <h2>Refund & Cancellation Policy</h2>
+      <p>
+        Add the applicable subscription cancellation and refund terms
+        for TWYST here. Make sure they accurately reflect your payment
+        gateways, subscription plans and applicable platform policies.
+      </p>
+    </section>
+
+    <section class="legal-card" id="grievance">
+      <h2>Grievance Redressal</h2>
+      <p>
+        For complaints or grievances relating to content, age ratings,
+        descriptions or other services available on TWYST, users may
+        contact our grievance redressal team.
+      </p>
+      <p>
+        Email: <a href="mailto:SUPPORT_EMAIL">SUPPORT_EMAIL</a>
+      </p>
+    </section>
+
   </main>
+
+  <footer>
+    <p>© <span id="year"></span> <strong>TWYST</strong>. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
 </body>
 </html>
